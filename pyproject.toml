@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rseq-cpu-restart-window-validator"
+version = "0.1.0"
+description = "Generation-fenced multi-tenant CPU restart, migration and recovery validator"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task Agent" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["rseq_cpu_restart_window_validator"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.unittest]
+start-directory = "tests"
